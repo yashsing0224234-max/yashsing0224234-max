@@ -26,4 +26,4 @@ I'm a B.Tech CSE student in Bhilai, India. I build small web apps and use Java p
 - **[Quiz Game](https://github.com/yashsing0224234-max/quiz-game)** · HTML, CSS, JavaScript  
   A browser quiz that keeps track of the current question and the score without a backend.
 
-[View repositories](https://github.com/yashsing0224234-max?tab=repositories) · [GitHub activity](https://github.com/yashsing0224234-max?tab=overview#contributions-calendar-heading)
+[View repositories](https://github.com/yashsing0224234-max?tab=repositories)
