@@ -3,15 +3,15 @@
 I'm a B.Tech CSE student in Bhilai, India. I build small web apps and use Java projects to practice data structures.
 
 - **Currently learning:** Backend development with Node.js and DSA in Java
-- **Right now:** Getting better at writing code someone else can run without asking me first
+- **What I build:** Small browser apps and Java tools that are easy to run locally
 
 ## 🛠️ Tech Stack
 
-**Languages**  
-![Java](https://img.shields.io/badge/Java-A84128?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1B26) ![C](https://img.shields.io/badge/C-225A92?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-2D6695?style=for-the-badge&logo=python&logoColor=white)
-
-**Web, data & tools**  
-![HTML](https://img.shields.io/badge/HTML-B74729?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-6843A3?style=for-the-badge&logo=css&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-356840?style=for-the-badge&logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-155879?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-A33E2C?style=for-the-badge&logo=git&logoColor=white)
+<table>
+  <tr><th scope="row" align="left">Languages</th><td><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/java/java-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;Java&nbsp;&nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;JavaScript&nbsp;&nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;C&nbsp;&nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;Python</td></tr>
+  <tr><th scope="row" align="left">Web</th><td><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/html5/html5-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;HTML&nbsp;&nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/css3/css3-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;CSS&nbsp;&nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/nodejs/nodejs-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;Node.js</td></tr>
+  <tr><th scope="row" align="left">Data & tools</th><td><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/sqlite/sqlite-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;SQLite&nbsp;&nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" width="20" height="20" alt="" valign="middle" />&nbsp;Git</td></tr>
+</table>
 
 ## 🔗 Socials
 
