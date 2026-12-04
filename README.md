@@ -2,7 +2,7 @@
 
 i’m yash, a b.tech cse student in bhilai. i build web apps outside class and use my java coursework to get better at data structures.
 
-[portfolio](https://kai-portfolio.yashsing0224234.chatgpt.site/) · [github activity](https://github.com/yashsing0224234-max?tab=overview#js-contribution-activity)
+[portfolio](https://kai-portfolio.yashsing0224234.chatgpt.site/) · [repositories](https://github.com/yashsing0224234-max?tab=repositories)
 
 ## selected work
 
