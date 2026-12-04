@@ -10,9 +10,9 @@ Backend development with Node.js and data structures and algorithms in Java.
 - [Digital Stopwatch](https://github.com/yashsing0224234-max/digital-stopwatch-logic-simulation): I built a stopwatch in Java. The tricky part was keeping the time already counted when I paused it, so it could pick up where it left off.
 - [Quiz Game](https://github.com/yashsing0224234-max/quiz-game): I made a multiple-choice quiz that runs in the browser. It gave me practice keeping track of the current question and score as the player moves through the quiz.
 
-## Skills
-Java, JavaScript, HTML/CSS, Git
+## Tech Stack
+Java, JavaScript, C, Python, HTML/CSS, Node.js, SQLite, Git
 
 ## Contact
-Email: [PLACEHOLDER]  
-LinkedIn: [PLACEHOLDER]
+Email: [yashsing0224234@gmail.com](mailto:yashsing0224234@gmail.com)  
+LinkedIn: [Yash Singh](https://www.linkedin.com/in/yash-logic)
