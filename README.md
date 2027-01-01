@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/yashsing0224234-max/yashsing0224234-max/raw/refs/heads/main/assets/banner.gif" alt="night city" width="50%" />
+  <img src="assets/banner.gif" alt="night city" width="50%" />
 </p>
 </div>
 
