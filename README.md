@@ -1,22 +1,86 @@
-<h1 align="center">Yash Singh</h1>
-<p align="center">B.Tech CSE · Bhilai, India<br><a href="https://www.linkedin.com/in/yash-logic">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:yashsing0224234@gmail.com">Email</a></p>
+<div align="center">
 
-I build small Java tools and browser apps. Right now I'm learning backend development with Node.js and practicing data structures in Java.
+### Yash Kumar Singh, `yashcodes`
+<sup><i>CS core student · B.Tech CSE (AI & ML), Rungta University, Bhilai · ex web3 collab manager</i></sup>
 
-### GitHub activity
 
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyashsing0224234-max&query=%24.public_repos&label=public%20repos&style=flat&color=347d69)](https://github.com/yashsing0224234-max?tab=repositories) [![GitHub followers](https://img.shields.io/github/followers/yashsing0224234-max?label=followers&style=flat&color=347d69)](https://github.com/yashsing0224234-max?tab=followers)
+<p>
+<samp>
+/ <a href="https://reachfounders.cloud.run">reachfounders</a>
+/ <a href="https://x.com/Stoner0004">x</a>
+/ <a href="https://www.linkedin.com/in/yash-logic">linkedin</a>
+/ <a href="https://github.com/yashsing0224234-max?tab=repositories">repos</a> /
+</samp>
+</p>
 
-[Contribution activity ↗](https://github.com/yashsing0224234-max#js-contribution-activity)
+<p>
+<a href="https://github.com/yashsing0224234-max?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyashsing0224234-max&query=%24.public_repos&label=PUBLIC_REPOS&style=for-the-badge&color=347d69" height="22" alt="Public repositories" /></a>
+<a href="https://github.com/yashsing0224234-max?tab=followers"><img src="https://img.shields.io/github/followers/yashsing0224234-max?label=FOLLOWERS&style=for-the-badge&color=347d69" height="22" alt="GitHub followers" /></a>
+<a href="https://reachfounders.cloud.run"><img src="https://img.shields.io/badge/REACHFOUNDERS-LIVE-000000?style=for-the-badge&logo=googlecloud&logoColor=FFFFFF" height="22" alt="ReachFounders live app" /></a>
+</p>
 
-### Selected projects
+</div>
 
-| Project | What I built |
-| --- | --- |
-| [Contact Manager with Fast Search](https://github.com/yashsing0224234-max/Contact-Manager-with-Fast-Search) | A Java contact book. I used a hash map for phone lookups and a binary search tree to browse names in order. |
-| [Digital Stopwatch](https://github.com/yashsing0224234-max/digital-stopwatch-logic-simulation) | A Java stopwatch that remembers elapsed time when I pause it and continues from there when I press resume. |
-| [Quiz Game](https://github.com/yashsing0224234-max/quiz-game) | A browser quiz that tracks the current question and updates the score after each answer. |
+---
 
-### Tech stack
+CS core undergrad learning and building in AI. Before that, I spent 2025–2026
+managing web3 collabs, partnerships and communities. Now I build small tools and
+ship them, starting with ReachFounders.
 
-![Java, JavaScript, C, Python, HTML, CSS, Node.js, SQLite and Git](https://skillicons.dev/icons?i=java,js,c,py,html,css,nodejs,sqlite,git&perline=9)
+---
+
+#### selected work
+
+<table>
+    <tr>
+        <td align="center">
+            <a href="https://github.com/yashsing0224234-max/backdoor-free"><b>reachfounders</b></a> · <a href="https://reachfounders.cloud.run">reachfounders.cloud.run</a>
+            <br>
+            Finds freshly hiring startups across public job sources and drafts founder outreach emails. Python/FastAPI backend, JavaScript frontend, deployed on Google Cloud Run. Free and open source.
+        </td>
+        <td align="center">
+            <a href="https://github.com/yashsing0224234-max/bhilai-civicai"><b>bhilai civicai</b></a>
+            <br>
+            Map-based app for reporting civic issues in Bhilai with photos, ward and category filters, and an admin review flow. Node.js, SQLite and Leaflet.
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <a href="https://github.com/yashsing0224234-max/Contact-Manager-with-Fast-Search"><b>contact manager</b></a> · <a href="https://github.com/yashsing0224234-max/Contact-Manager-with-Fast-Search#readme">readme</a>
+            <br>
+            Java 21 console contact directory. HashMap for phone lookups, a binary search tree for names, file storage, and a small test suite.
+        </td>
+        <td align="center">
+            <a href="https://github.com/yashsing0224234-max/quiz-game"><b>quiz game</b></a> · <a href="https://yash-quiz-game.vercel.app/">live</a>
+            <br>
+            Browser quiz in plain HTML, CSS and JavaScript, with score tracking, a progress bar and a result message.
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <a href="https://github.com/yashsing0224234-max/digital-stopwatch-logic-simulation"><b>digital stopwatch</b></a> · <a href="https://github.com/yashsing0224234-max/digital-stopwatch-logic-simulation#readme">readme</a>
+            <br>
+            Core Java OOP stopwatch with start, pause, resume and reset, keeping elapsed time across pauses.
+        </td>
+        <td align="center">
+            <a href="https://github.com/yashsing0224234-max/Python-Practical-Yash-Kumar-Singh-RU-25-11630"><b>python practicals</b></a> · <a href="https://github.com/yashsing0224234-max/Python-Practical-Yash-Kumar-Singh-RU-25-11630#readme">readme</a>
+            <br>
+            Coursework programs across five units, including recursion, file handling, and NumPy/Pandas/Matplotlib data analysis.
+        </td>
+    </tr>
+</table>
+
+<details>
+<summary><b>more things i've built</b></summary>
+<br>
+
+- [Password strength checker](https://github.com/yashsing0224234-max/yashkumarsingh-RU-25-11630): C mini-project that checks length, uppercase letters and digits
+- [hello-world](https://github.com/yashsing0224234-max/hello-world): my first GitHub repository
+
+</details>
+
+#### tech i've used
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,js,nodejs,java,c,html,css,sqlite,firebase,gcp,vercel&perline=12" alt="Python, FastAPI, JavaScript, Node.js, Java, C, HTML, CSS, SQLite, Firebase, Google Cloud, Vercel" />
+</p>
