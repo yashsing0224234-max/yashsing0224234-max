@@ -19,6 +19,9 @@
 <a href="https://reachfounders.cloud.run"><img src="https://img.shields.io/badge/REACHFOUNDERS-LIVE-000000?style=for-the-badge&logo=googlecloud&logoColor=FFFFFF" height="22" alt="ReachFounders live app" /></a>
 </p>
 
+<p align="center">
+  <img src="assets/banner.gif" alt="night city" width="50%" />
+</p>
 </div>
 
 ---
